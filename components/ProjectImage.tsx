@@ -15,7 +15,7 @@ export function ProjectImage({ src, alt, className }: ProjectImageProps) {
   if (hasError) {
     return (
       <div
-        className={`flex h-full min-h-48 w-full items-center justify-center rounded-xl border border-[var(--border)] bg-[linear-gradient(135deg,#111,#1a1a1a)] text-sm text-[var(--text-muted)] ${className ?? ""}`}
+        className={`flex h-full min-h-48 w-full items-center justify-center bg-[linear-gradient(135deg,var(--bg-secondary),var(--bg-tertiary))] text-sm text-[var(--text-muted)] ${className ?? ""}`}
       >
         Screenshot placeholder
       </div>

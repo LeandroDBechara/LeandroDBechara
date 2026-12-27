@@ -26,7 +26,7 @@ export function LanguageToggle() {
   };
 
   return (
-    <div className="inline-flex rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] p-1">
+    <div className="inline-flex rounded-full border border-[var(--border)] bg-[var(--bg-secondary)]">
       {locales.map((candidate) => {
         const active = locale === candidate;
         return (
@@ -35,14 +35,15 @@ export function LanguageToggle() {
             type="button"
             onClick={() => changeLocale(candidate)}
             aria-label={candidate === "en" ? t("switch_to_en") : t("switch_to_es")}
+            aria-pressed={active}
             className={cn(
-              "rounded-lg px-3 py-1.5 text-xs font-semibold uppercase transition-colors",
+              "h-10 rounded-full px-4 text-xs font-semibold transition-[background-color,color,transform] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] active:scale-[0.95]",
               active
-                ? "bg-[var(--accent)] text-[var(--bg-primary)]"
-                : "text-[var(--text-secondary)] hover:bg-[var(--bg-tertiary)] hover:text-[var(--text-primary)]"
+                ? "bg-[var(--accent)] text-[var(--bg-primary)] hover:bg-[var(--accent-hover)] active:bg-[var(--accent-pressed)]"
+                : "text-[var(--text-secondary)] hover:bg-[var(--bg-tertiary)] hover:text-[var(--text-primary)] active:bg-[var(--border)]"
             )}
           >
-            {candidate}
+            {candidate.toUpperCase()}
           </button>
         );
       })}

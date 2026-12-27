@@ -1,27 +1,48 @@
 @import "tailwindcss";
 
+/*
+ * Design tokens — dark premium.
+ * One accent color (--accent); hover/pressed states are mixes of that same hue.
+ * Spacing: only multiples of 8px (Tailwind steps 2, 4, 6, 8, 10, 12, 16, 24, 32).
+ */
 :root {
-  --bg-primary: #0a0a0a;
-  --bg-secondary: #111111;
-  --bg-tertiary: #1a1a1a;
-  --border: #262626;
-  --text-primary: #fafafa;
-  --text-secondary: #a1a1a1;
-  --text-muted: #525252;
-  --accent: #22d3ee;
-  --accent-hover: #06b6d4;
-  --success: #10b981;
-  --warning: #f59e0b;
+  --bg-primary: #0e0f12;
+  --bg-secondary: #15171c;
+  --bg-tertiary: #1d2027;
+  --border: #262a33;
+  --border-strong: #353a45;
+  --text-primary: #f2f0eb;
+  --text-secondary: #a3a6ae;
+  --text-muted: #868a94;
+  --accent: #d9b77e;
+  --accent-hover: color-mix(in oklab, var(--accent) 82%, white);
+  --accent-pressed: color-mix(in oklab, var(--accent) 78%, black);
+  --accent-soft: color-mix(in oklab, var(--accent) 12%, transparent);
+  --accent-softer: color-mix(in oklab, var(--accent) 6%, transparent);
 }
 
 @theme inline {
-  --font-sans: var(--font-inter);
-  --font-mono: var(--font-jetbrains-mono);
+  --font-sans: var(--font-geist);
+  --font-display: var(--font-fraunces);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
-  font-family: var(--font-inter), sans-serif;
-  background: var(--bg-primary);
+  font-family: var(--font-geist), system-ui, sans-serif;
+  background:
+    radial-gradient(1200px 640px at 72% -160px, var(--accent-softer), transparent 70%),
+    var(--bg-primary);
+  background-attachment: fixed;
   color: var(--text-primary);
 }
 
@@ -34,25 +55,55 @@ body {
   color: var(--text-primary);
 }
 
+/* 12-column layout container: 16px gutters on mobile, 64px on wide screens. */
 .container-width {
   width: 100%;
-  max-width: 1024px;
+  max-width: calc(1440px + 128px);
   margin-inline: auto;
-  padding-inline: 1rem;
+  padding-inline: 16px;
 }
 
 @media (min-width: 768px) {
   .container-width {
-    padding-inline: 1.5rem;
+    padding-inline: 32px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-width {
+    padding-inline: 64px;
+  }
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .bento {
+    gap: 24px;
   }
 }
 
 .section-spacing {
-  padding-block: 3rem;
+  padding-block: 48px;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .section-spacing {
-    padding-block: 5rem;
+    padding-block: 64px;
   }
+}
+
+/* Bento tile surface. */
+.tile {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: linear-gradient(180deg, color-mix(in oklab, var(--bg-tertiary) 55%, var(--bg-secondary)), var(--bg-secondary) 40%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.04),
+    0 24px 48px -24px rgb(0 0 0 / 0.6);
 }

@@ -1,5 +1,6 @@
 import { Mail } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { buttonClass } from "./Button";
 
 export function Footer() {
   const t = useTranslations("footer");
@@ -8,35 +9,27 @@ export function Footer() {
   return (
     <footer className="border-t border-[var(--border)] py-8">
       <div className="container-width flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
-        <div>
+        <div className="flex flex-col gap-2">
           <p className="text-sm text-[var(--text-secondary)]">{t("copyright", { year })}</p>
           <p className="text-xs text-[var(--text-muted)]">{t("made_with")}</p>
         </div>
-        <div className="flex items-center gap-3">
-          <a
-            href="mailto:leodbechara@gmail.com"
-            className="rounded-lg border border-[var(--border)] px-3 py-2 text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent)]"
-            aria-label="Email"
-          >
-            <span className="inline-flex items-center gap-2">
-              <Mail className="size-4" /> Email
-            </span>
+        <div className="flex flex-wrap items-center gap-2">
+          <a href="mailto:leodbechara@gmail.com" className={buttonClass("ghost", "sm")}>
+            <Mail className="size-4" aria-hidden /> Email
           </a>
           <a
             href="https://github.com/LeandroDBechara"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg border border-[var(--border)] px-3 py-2 text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent)]"
-            aria-label="GitHub"
+            className={buttonClass("ghost", "sm")}
           >
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/leandro-david-bechara/"
+            href="https://www.linkedin.com/in/leandrodavidbechara"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg border border-[var(--border)] px-3 py-2 text-sm text-[var(--text-secondary)] transition-colors hover:text-[var(--accent)]"
-            aria-label="LinkedIn"
+            className={buttonClass("ghost", "sm")}
           >
             LinkedIn
           </a>

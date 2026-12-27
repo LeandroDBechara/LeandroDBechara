@@ -3,6 +3,7 @@
 import { X } from "lucide-react";
 import Image from "next/image";
 import { useEffect } from "react";
+import { buttonClass } from "./Button";
 
 type LightboxProps = {
   src: string;
@@ -40,10 +41,10 @@ export function Lightbox({ src, alt, isOpen, onClose }: LightboxProps) {
       <button
         type="button"
         onClick={onClose}
-        className="absolute right-4 top-4 rounded-full bg-[var(--bg-secondary)] p-2 text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-tertiary)] hover:text-[var(--text-primary)]"
+        className={buttonClass("secondary", "icon", "absolute right-4 top-4")}
         aria-label="Close"
       >
-        <X className="size-6" />
+        <X className="size-4" />
       </button>
 
       <div
@@ -55,7 +56,7 @@ export function Lightbox({ src, alt, isOpen, onClose }: LightboxProps) {
           alt={alt}
           width={1920}
           height={1080}
-          className="max-h-[90vh] w-auto rounded-lg object-contain"
+          className="max-h-[90vh] w-auto rounded-2xl object-contain"
           priority
         />
       </div>

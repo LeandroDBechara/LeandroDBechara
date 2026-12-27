@@ -5,7 +5,6 @@ import {
   Gamepad2,
   Terminal,
   Container,
-  Cloud,
   Palette,
   Share2,
   FileCode,
@@ -14,7 +13,11 @@ import {
   Layers,
   Braces,
   Cpu,
-  TestTubeDiagonal,
+  ChartColumn,
+  Map,
+  Send,
+  SquareKanban,
+  Table2,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -28,10 +31,24 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   SQL: Database,
   Python: Braces,
 
+  // Data
+  Databricks: Layers,
+  "Apache Spark": Cpu,
+  PySpark: Cpu,
+  "Delta Lake": Database,
+  "Unity Catalog": Database,
+  "ETL/ELT": Share2,
+  Medallion: Layers,
+  "Power BI": ChartColumn,
+  Tableau: ChartColumn,
+  "Microsoft Excel": Table2,
+  ArcGIS: Map,
+
   // Frameworks
   React: Box,
   "React Native": Box,
   "Next.js": Layers,
+  Expo: Box,
   NestJS: Server,
   ".NET": Box,
   Unity: Gamepad2,
@@ -42,14 +59,16 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   PostgreSQL: Database,
   MySQL: Database,
   "SQL Server": Database,
+  Supabase: Database,
   Docker: Container,
 
   // Tools
-  "Google Cloud": Cloud,
   Git: Share2,
-  "Framer Motion": Cpu,
+  GitHub: Share2,
+  Jira: SquareKanban,
+  Postman: Send,
+  Figma: Palette,
   "Tailwind CSS": Palette,
-  "Vitest": TestTubeDiagonal,
 };
 
 type TechBadgeProps = {
@@ -63,11 +82,11 @@ export function TechBadge({ children, className }: TechBadgeProps) {
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-tertiary)] px-2.5 py-1 font-mono text-xs text-[var(--text-secondary)] transition-colors duration-200 hover:text-[var(--accent)]",
+        "inline-flex h-8 items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-primary)]/60 px-4 text-xs text-[var(--text-secondary)]",
         className
       )}
     >
-      {Icon && <Icon className="size-3.5 shrink-0" />}
+      {Icon && <Icon className="size-4 shrink-0 text-[var(--text-muted)]" />}
       {children}
     </span>
   );

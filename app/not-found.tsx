@@ -1,21 +1,36 @@
-import { Link } from "@/lib/i18n/navigation";
+import { buttonClass } from "@/components/Button";
+import Link from "next/link";
+import { Fraunces, Geist } from "next/font/google";
+
+// Root 404 renders outside app/[locale]/layout.tsx, so it provides its own <html> and <body>.
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  axes: ["opsz", "SOFT"],
+});
+
+const geist = Geist({
+  variable: "--font-geist",
+  subsets: ["latin"],
+});
 
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen items-center justify-center px-4">
-      <div className="w-full max-w-xl rounded-3xl border border-[var(--border)] bg-[var(--bg-secondary)] p-8 text-center">
-        <p className="mb-2 font-mono text-sm text-[var(--accent)]">404</p>
-        <h1 className="mb-3 text-3xl font-bold">Page not found</h1>
-        <p className="mb-6 text-[var(--text-secondary)]">
-          The page you are trying to access does not exist or was moved.
-        </p>
-        <Link
-          href="/"
-          className="inline-flex rounded-xl border border-[var(--accent)] bg-[var(--accent)] px-4 py-2 text-sm font-medium text-[var(--bg-primary)] transition-colors hover:bg-[var(--accent-hover)]"
-        >
-          Go to home
-        </Link>
-      </div>
-    </main>
+    <html lang="en" className={`${fraunces.variable} ${geist.variable} h-full`}>
+      <body className="min-h-full bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased">
+        <main className="flex min-h-screen items-center justify-center px-4">
+          <div className="tile flex w-full max-w-xl flex-col items-center gap-4 p-8 text-center lg:p-12">
+            <p className="font-display text-6xl text-[var(--accent)]">404</p>
+            <h1 className="font-display text-3xl font-medium tracking-tight">Page not found</h1>
+            <p className="text-[var(--text-secondary)]">
+              The page you are trying to access does not exist or was moved.
+            </p>
+            <Link href="/" className={buttonClass("primary", "md", "mt-4")}>
+              Go to home
+            </Link>
+          </div>
+        </main>
+      </body>
+    </html>
   );
 }
