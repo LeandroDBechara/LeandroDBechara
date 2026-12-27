@@ -3,7 +3,6 @@
   "title": "VerdeandoApp",
   "titleEs": "VerdeandoApp",
   "year": 2024,
-  "status": "production",
   "category": "mobile",
   "thumbnail": "/projects/VerdeandoApp/Logo.png",
   "gallery": [
@@ -14,38 +13,44 @@
     "/projects/VerdeandoApp/intercambio.jpg",
     "/projects/VerdeandoApp/noticia.jpg"
   ],
-  "technologies": ["React Native", "TypeScript", "NestJS", "PostgreSQL"],
+  "technologies": [
+    "React Native",
+    "Expo",
+    "TypeScript",
+    "Google Maps",
+    "Mapbox"
+  ],
   "github": "https://github.com/LeandroDBechara/VerdeandoApp",
   "apk": "",
-  "summary": "Mobile app focused on encouraging sustainable recycling habits and environmental care.",
-  "summaryEs": "Aplicacion mobile enfocada en incentivar la adopcion de habitos sostenibles de reciclaje y el cuidado medioambiental.",
-  "problem": "People interested in sustainability often need practical, daily guidance and quick access to trusted information.",
-  "problemEs": "Promover prácticas de cuidado ambiental que fomenten hábitos sostenibles relacionados con el reciclaje y la correcta gestión de residuos.",
-  "solution": "I built a mobile-first experience that centralizes recycling points, informative content, progress tracking and reward acquisition.",
-  "solutionEs": "Construí una experiencia mobile-first que centraliza puntos de reciclaje, contenido informativo, seguimiento de progreso y obtencion de recompensas.",
+  "parent": "verdeando",
+  "summary": "Mobile app that rewards people for recycling: they find recycling points, register what they recycle and redeem points for rewards.",
+  "summaryEs": "App móvil que premia el reciclaje: el usuario encuentra puntos verdes, registra lo que recicla y canjea sus puntos por recompensas.",
+  "problem": "Recycling takes effort and rarely gives anything back. People need to know where to take each material and have a reason to keep doing it.",
+  "problemEs": "Reciclar lleva esfuerzo y pocas veces da algo a cambio. La gente necesita saber dónde llevar cada material y tener un motivo para sostener el hábito.",
+  "solution": "I built an app with a map of recycling points and QR exchanges that a collaborator confirms on site to credit the points, plus coupons, events, rankings and news.",
+  "solutionEs": "Construí una app con un mapa de puntos de reciclaje e intercambios por QR que un colaborador confirma en el lugar para acreditar los puntos, además de cupones, eventos, rankings y noticias.",
   "challenges": [
-    "Designing a clear onboarding flow for non-technical users",
-    "Keeping mobile performance consistent on low-end devices",
-    "Synchronizing app data with backend services",
-    "Designing a clear reward system for users"
+    "Organizing state and API calls by domain with React Context",
+    "Geocoding both ways with Mapbox: from address to coordinates and from a map tap to an address",
+    "Designing a reward system that is clear to users"
   ],
   "challengesEs": [
-    "Mantener rendimiento estable en dispositivos de gama baja",
-    "Sincronizar los datos de la app con servicios backend",
-    "Disenar un sistema de recompensas claro para usuarios"
+    "Organizar el estado y las llamadas a la API por dominio con React Context",
+    "Integrar geocodificación en ambos sentidos con Mapbox: de dirección a coordenadas y de un toque en el mapa a dirección",
+    "Diseñar un sistema de recompensas claro para los usuarios"
   ],
   "features": [
-    "Recycling points catalog",
-    "Informative content about sustainability",
-    "Progress tracking and reward acquisition",
-    "Progress-oriented UX and reminders"
+    "Map of recycling points with filters by material",
+    "Waste-for-points exchanges with QR codes",
+    "Coupons, events with point multipliers and rankings",
+    "Forms validated with React Hook Form and Zod"
   ],
   "featuresEs": [
-    "Catalogo de puntos de reciclaje",
-    "Contenido informativo sobre el reciclaje",
-    "Seguimiento de progreso y recordatorios de reciclaje",
-    "Obtencion de recompensas por el reciclaje"
+    "Mapa de puntos de reciclaje con filtros por material",
+    "Intercambio de residuos por puntos con códigos QR",
+    "Cupones, eventos con multiplicadores de puntos y rankings",
+    "Formularios validados con React Hook Form y Zod"
   ],
-  "architecture": "React Native client consuming API endpoints, with modular features for users, recycling points, rewards and news.",
-  "architectureEs": "Cliente React Native consumiendo endpoints API, con modulos para usuarios, puntos de reciclaje, recompensas y noticias."
+  "architecture": "React Native client with Expo Router and one React Context per domain, consuming the Verdeando API built with NestJS and PostgreSQL.",
+  "architectureEs": "Cliente React Native con Expo Router y un React Context por dominio, que consume la API de Verdeando hecha con NestJS y PostgreSQL."
 }

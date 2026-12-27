@@ -3,7 +3,6 @@
   "title": "VerdeandoTheGame",
   "titleEs": "VerdeandoTheGame",
   "year": 2026,
-  "status": "development",
   "category": "game",
   "thumbnail": "/projects/VerdeandoTheGame/Logo.png",
   "gallery": [
@@ -12,36 +11,40 @@
     "/projects/VerdeandoTheGame/logro.png",
     "/projects/VerdeandoTheGame/quiz.png"
   ],
-  "technologies": ["Unity", "C#", "ShaderLab"],
+  "technologies": [
+    "Unity",
+    "C#"
+  ],
   "github": "https://github.com/LeandroDBechara/VerdeandoTheGame",
-  "summary": "Clicker game project in Unity for the Verdeando ecosystem.",
-  "summaryEs": "Proyecto de juego clicker en Unity para el ecosistema Verdeando.",
-  "problem": "Verdeando needed an educational and interactive game to promote sustainable practices from an early age.",
-  "problemEs": "Verdeando busca una experiencia educativa e interactiva para promover practicas saludables desde edades tempranas.",
-  "solution": "I built a clicker game in Unity with a custom visual style and gameplay mechanics that are easy to understand and play.",
-  "solutionEs": "Construi un juego clicker con un estilo visual natural y mecánicas de juego faciles de entender y jugar.",
+  "parent": "verdeando",
+  "summary": "Educational incremental game about recycling, built with Unity 6 and connected to the Verdeando ecosystem.",
+  "summaryEs": "Juego incremental educativo sobre reciclaje, hecho con Unity 6 y conectado al ecosistema Verdeando.",
+  "problem": "Verdeando needed a playful way to teach recycling habits, one that kept players coming back.",
+  "problemEs": "Verdeando necesitaba una forma lúdica de enseñar hábitos de reciclaje, que invitara a volver a jugar.",
+  "solution": "I developed an incremental game with 6 types of workers, upgrades, missions and a daily 5-question quiz, which shares accounts with the mobile app.",
+  "solutionEs": "Desarrollé un juego incremental con 6 tipos de trabajadores, mejoras, misiones y un cuestionario diario de 5 preguntas, que comparte cuentas con la app móvil.",
   "challenges": [
-    "Ecosistem integration",
-    "Incremental gameplay balance",
-    "Visual identity definition",
-    "Shared reward system balance"
+    "Syncing local and cloud saves while keeping the most recent game",
+    "Balancing the incremental progression",
+    "Defining the game's visual identity"
   ],
   "challengesEs": [
-    "Integracion con el ecosistema Verdeando",
-    "Balance de la progresion incremental del juego",
-    "Definicion la identidad visual del juego",
-    "Balance del sistema de recompensas compartido"
+    "Sincronizar la partida local y la de la nube conservando la más reciente",
+    "Balancear la progresión incremental del juego",
+    "Definir la identidad visual del juego"
   ],
   "features": [
-    "Simple and incremental gameplay",
-    "Educational trivia",
-    "Shared reward system"
+    "Workers and upgrades with costs that grow at each level",
+    "Daily quiz about recycling, rewarded with eco-points",
+    "Missions tied to the player's progress",
+    "Content editable without touching code (ScriptableObjects)"
   ],
   "featuresEs": [
-    "Juego en bucle, simple e incremental",
-    "Trivias educativas",
-    "Sistemas de recompensas compartido"
+    "Trabajadores y mejoras con costos que crecen en cada nivel",
+    "Cuestionario diario sobre reciclaje que otorga ecopuntos",
+    "Misiones ligadas al progreso del jugador",
+    "Contenido editable sin modificar código (ScriptableObjects)"
   ],
-  "architecture": "Unity scene-based module architecture with backend API communication.",
-  "architectureEs": "Arquitectura de modulos por escenas en Unity con comunicacion con API backend."
+  "architecture": "Unity modules split into controller, interface and data asset, with cloud saves through the Verdeando API and up to 3 retries.",
+  "architectureEs": "Módulos de Unity separados en controlador, interfaz y datos, con guardado en la nube mediante la API de Verdeando y hasta 3 reintentos."
 }

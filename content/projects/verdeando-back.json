@@ -3,40 +3,46 @@
   "title": "VerdeandoBack",
   "titleEs": "VerdeandoBack",
   "year": 2025,
-  "status": "production",
   "category": "backend",
   "thumbnail": "/projects/VerdeandoBack/Logo.png",
-  "gallery": [
- 
+  "gallery": [],
+  "technologies": [
+    "NestJS",
+    "TypeScript",
+    "Prisma",
+    "PostgreSQL",
+    "Supabase"
   ],
-  "technologies": ["NestJS", "Prisma", "PostgreSQL", "TypeScript"],
   "github": "https://github.com/LeandroDBechara/VerdeandoBack",
-  "summary": "Backend API powering Verdeando with scalable service modules and clean contracts.",
-  "summaryEs": "API backend que potencia Verdeando con modulos escalables y contratos claros.",
-  "problem": "The ecosystem needed a reliable API to manage user data, plant information and integrations.",
-  "problemEs": "El ecosistema Verdeando necesitaba una API confiable para gestionar usuarios, informacion e integraciones.",
-  "solution": "I developed a NestJS backend with Prisma and PostgreSQL, structured around maintainable and scalable modules.",
-  "solutionEs": "Desarrolle un backend NestJS con Prisma y PostgreSQL, estructurado en modulos mantenibles y escalables.",
+  "parent": "verdeando",
+  "summary": "REST API with over 50 endpoints that serves the Verdeando mobile app and video game, developed in a team of two.",
+  "summaryEs": "API REST con más de 50 endpoints que da servicio a la app móvil y al videojuego de Verdeando, desarrollada en un equipo de dos personas.",
+  "problem": "The Verdeando mobile app and video game needed to share users, points and rewards, and to confirm that each recycling exchange really took place.",
+  "problemEs": "La app móvil y el videojuego de Verdeando necesitaban compartir usuarios, puntos y recompensas, y comprobar que cada intercambio de residuos ocurriera de verdad.",
+  "solution": "We developed a modular NestJS API with 12 relational entities in PostgreSQL. Each exchange generates a signed QR code, valid for 7 days, that a collaborator confirms at the recycling point.",
+  "solutionEs": "Desarrollamos una API modular en NestJS con 12 entidades relacionales en PostgreSQL. Cada intercambio genera un código QR firmado, válido por 7 días, que un colaborador confirma en el punto de reciclaje.",
   "challenges": [
-    "Designing clear API boundaries for app growth",
-    "Balancing validation, performance and clean architecture",
-    "Maintaining database consistency across features"
+    "Serving a mobile app and a video game from a single API",
+    "Designing exchanges that credit points only after on-site confirmation",
+    "Combining events, point multipliers and recycling points in the same rules"
   ],
   "challengesEs": [
-    "Definir limites claros de API para escalar la app",
-    "Balancear validaciones, performance y arquitectura limpia",
-    "Mantener consistencia de datos entre features"
+    "Dar servicio a una app móvil y a un videojuego desde una sola API",
+    "Diseñar intercambios que acreditan puntos solo después de la confirmación en el lugar",
+    "Combinar eventos, multiplicadores de puntos y puntos de reciclaje en las mismas reglas"
   ],
   "features": [
-    "Modular REST API endpoints",
-    "Prisma-based data access layer",
-    "Structured validation and error handling"
+    "JWT authentication, bcrypt password hashing and 3 user roles",
+    "Password recovery by email",
+    "Statistics dashboard with rankings, most recycled materials and most redeemed rewards",
+    "Swagger documentation and input validation with DTOs"
   ],
   "featuresEs": [
-    "Endpoints REST modulares",
-    "Capa de acceso a datos con Prisma",
-    "Validaciones y manejo de errores estructurado"
+    "Autenticación JWT, cifrado de contraseñas con bcrypt y 3 roles de usuario",
+    "Recuperación de contraseña por correo",
+    "Panel de estadísticas con rankings, materiales más reciclados y recompensas más canjeadas",
+    "Documentación con Swagger y validación de datos con DTOs"
   ],
-  "architecture": "NestJS module architecture, Prisma ORM and PostgreSQL relational modeling for service reliability.",
-  "architectureEs": "Arquitectura por modulos en NestJS, ORM Prisma y modelado relacional en PostgreSQL para alta confiabilidad."
+  "architecture": "One NestJS module per domain, with Prisma ORM, versioned migrations and PostgreSQL. Images are stored in Supabase.",
+  "architectureEs": "Un módulo de NestJS por dominio, con Prisma ORM, migraciones versionadas y PostgreSQL. Las imágenes se guardan en Supabase."
 }

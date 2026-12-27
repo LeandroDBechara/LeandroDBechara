@@ -1,0 +1,71 @@
+{
+  "slug": "verdeando",
+  "title": "Verdeando",
+  "titleEs": "Verdeando",
+  "year": 2024,
+  "category": "full-stack",
+  "thumbnail": "/projects/VerdeandoBack/Logo.png",
+  "gallery": [
+    "/projects/VerdeandoApp/inicio.jpg",
+    "/projects/VerdeandoApp/mapa.jpg",
+    "/projects/VerdeandoApp/intercambio.jpg",
+    "/projects/VerdeandoTheGame/rizo.png",
+    "/projects/VerdeandoTheGame/quiz.png",
+    "/projects/VerdeandoTheGame/logro.png"
+  ],
+  "technologies": [
+    "NestJS",
+    "TypeScript",
+    "PostgreSQL",
+    "Prisma",
+    "React Native",
+    "Expo",
+    "Unity",
+    "C#",
+    "Supabase",
+    "Google Maps",
+    "Mapbox"
+  ],
+  "github": "https://github.com/LeandroDBechara/VerdeandoBack",
+  "parts": [
+    "verdeando-app",
+    "verdeando-back",
+    "verdeando-the-game"
+  ],
+  "summary": "A recycling ecosystem where users trade recyclable waste for points and rewards. One API serves both the mobile app and the game.",
+  "summaryEs": "Ecosistema de reciclaje donde los usuarios cambian residuos reciclables por puntos y recompensas. Una sola API da servicio a la app móvil y al videojuego.",
+  "problem": "Recycling takes effort and rarely gives anything back. People need to know where to take each material and have a reason to keep doing it, and every exchange has to really take place before it earns points.",
+  "problemEs": "Reciclar lleva esfuerzo y pocas veces da algo a cambio. La gente necesita saber dónde llevar cada material y tener un motivo para sostener el hábito, y cada intercambio tiene que ocurrir de verdad antes de sumar puntos.",
+  "solution": "Three pieces share users, points and rewards: a mobile app with a map of recycling points and QR exchanges, an educational incremental game with a daily recycling quiz, and a REST API with over 50 endpoints that connects both. A collaborator confirms each exchange on site before the points are credited.",
+  "solutionEs": "Tres piezas comparten usuarios, puntos y recompensas: una app móvil con un mapa de puntos de reciclaje e intercambios por QR, un juego incremental educativo con un cuestionario diario sobre reciclaje y una API REST con más de 50 endpoints que conecta a ambos. Un colaborador confirma cada intercambio en el lugar antes de acreditar los puntos.",
+  "challenges": [
+    "Serving a mobile app and a video game from a single API",
+    "Designing exchanges that credit points only after on-site confirmation",
+    "Syncing local and cloud saves while keeping the most recent game",
+    "Geocoding both ways with Mapbox: from address to coordinates and from a map tap to an address"
+  ],
+  "challengesEs": [
+    "Dar servicio a una app móvil y a un videojuego desde una sola API",
+    "Diseñar intercambios que acreditan puntos solo después de la confirmación en el lugar",
+    "Sincronizar la partida local y la de la nube conservando la más reciente",
+    "Integrar geocodificación en ambos sentidos con Mapbox: de dirección a coordenadas y de un toque en el mapa a dirección"
+  ],
+  "features": [
+    "Accounts shared between the mobile app and the game",
+    "Map of recycling points with filters by material",
+    "Waste-for-points exchanges with signed QR codes, valid for 7 days",
+    "JWT authentication, bcrypt password hashing and 3 user roles",
+    "Daily quiz about recycling, rewarded with eco-points",
+    "Coupons, events with point multipliers and rankings"
+  ],
+  "featuresEs": [
+    "Cuentas compartidas entre la app móvil y el juego",
+    "Mapa de puntos de reciclaje con filtros por material",
+    "Intercambio de residuos por puntos con códigos QR firmados, válidos por 7 días",
+    "Autenticación JWT, cifrado de contraseñas con bcrypt y 3 roles de usuario",
+    "Cuestionario diario sobre reciclaje que otorga ecopuntos",
+    "Cupones, eventos con multiplicadores de puntos y rankings"
+  ],
+  "architecture": "One NestJS API with Prisma, PostgreSQL and JWT authentication serves two clients: the React Native app built with Expo and the Unity game, which saves progress to the cloud through the same API. Images are stored in Supabase.",
+  "architectureEs": "Una API en NestJS con Prisma, PostgreSQL y autenticación JWT da servicio a dos clientes: la app React Native hecha con Expo y el juego en Unity, que guarda la partida en la nube mediante la misma API. Las imágenes se guardan en Supabase."
+}
