@@ -1,79 +1,86 @@
 {
   "hero": {
     "title": "Leandro David Bechara",
-    "tagline": "Ingeniero de Sistemas · Desarrollador Mobile y Web",
-    "description": "Construyo soluciones de software que marcan la diferencia. Apasionado por el codigo limpio, el diseno de sistemas y productos digitales que la gente disfruta.",
+    "tagline": "Ingeniero en Sistemas de Información · Ingeniería y análisis de datos · Desarrollo full stack",
+    "description": "Construyo pipelines de datos, tableros y las aplicaciones que los alimentan, con Databricks, PySpark, SQL y Power BI, y con TypeScript, NestJS, React y PostgreSQL. Tengo 5 años de experiencia en IT y más de 3 en desarrollo, entre trabajo y proyectos propios.",
     "cta_projects": "Ver Proyectos",
     "cta_contact": "Contactame",
+    "availability_note": "Puestos de ingeniería de datos, análisis de datos o desarrollo JavaScript/TypeScript. Remoto, híbrido o presencial en Tucumán.",
     "cta_cv": "Descargar CV"
   },
   "nav": {
+    "experience": "Experiencia",
     "projects": "Proyectos",
-    "skills": "Skills",
+    "skills": "Habilidades",
     "contact": "Contacto",
-    "open_menu": "Abrir menu de navegacion",
-    "close_menu": "Cerrar menu de navegacion",
-    "switch_to_en": "Cambiar idioma a ingles",
-    "switch_to_es": "Cambiar idioma a espanol"
+    "open_menu": "Abrir menú de navegación",
+    "close_menu": "Cerrar menú de navegación",
+    "switch_to_en": "Cambiar idioma a inglés",
+    "switch_to_es": "Cambiar idioma a español"
   },
   "projects": {
     "title": "Proyectos",
-    "subtitle": "Trabajos en mobile, backend, web y desarrollo de videojuegos.",
+    "subtitle": "Trabajos de datos, backend, mobile, web y videojuegos.",
     "preview_title": "Proyectos Destacados",
     "view_project": "Ver Proyecto",
     "view_all": "Ver Todos los Proyectos",
     "view_live": "Ver Online",
-    "view_source": "Ver Codigo Fuente",
+    "view_source": "Ver Código Fuente",
     "download_apk": "Descargar APK",
-    "problem_solution": "Problema y Solucion",
+    "problem_solution": "Problema y Solución",
     "problem": "Problema",
-    "solution": "Solucion",
-    "technical_stack": "Stack Tecnico",
-    "key_features": "Features Principales",
-    "main_challenges": "Desafios Principales",
-    "status": {
-      "production": "En Produccion",
-      "development": "En Desarrollo",
-      "open-source": "Codigo Abierto",
-      "completed": "Completado",
-      "in-progress": "En Progreso",
-      "paused": "Pausado",
-      "cancelled": "Cancelado",
-      "practice learning project": "Proyecto de Aprendizaje"
-    },
+    "solution": "Solución",
+    "technical_stack": "Stack Técnico",
+    "key_features": "Características Principales",
+    "main_challenges": "Desafíos Principales",
+    "parts_title": "El ecosistema",
+    "parts_subtitle": "Tres piezas que comparten usuarios, puntos y recompensas a través de una sola API.",
+    "parts_count": "{count} piezas",
+    "part_of": "Parte del ecosistema {name}",
     "category": {
+      "data": "Datos",
       "web": "Web",
       "mobile": "Mobile",
-      "game": "Game",
+      "game": "Videojuego",
       "backend": "Backend",
       "frontend": "Frontend",
-      "full-stack": "Full-Stack"
+      "full-stack": "Full Stack"
     }
   },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "Dónde apliqué datos, desarrollo y soporte IT.",
+    "education_title": "Formación",
+    "education_degree": "Ingeniería en Sistemas de Información",
+    "education_institution": "Universidad Tecnológica Nacional (UTN)",
+    "education_location": "Tucumán, Argentina"
+  },
   "skills": {
-    "title": "Skills",
-    "subtitle": "Tecnologias con las que construyo software confiable.",
+    "title": "Habilidades",
+    "subtitle": "Tecnologías con las que construyo pipelines, tableros y aplicaciones.",
     "categories": {
-      "languages": "Lenguajes y Markup",
-      "frameworks": "Frameworks y Librerias",
-      "backend": "Backend y Base de Datos",
-      "tools": "Herramientas y Plataformas"
+      "data": "Ingeniería de datos",
+      "analytics": "Análisis de datos y GIS",
+      "languages": "Lenguajes",
+      "frontend": "Frontend y mobile",
+      "backend": "Backend y bases de datos",
+      "tools": "Herramientas"
     }
   },
   "contact": {
     "title": "Conectemos",
-    "subtitle": "Abierto a oportunidades. No dudes en escribirme.",
+    "subtitle": "Busco un puesto de ingeniería de datos, análisis de datos o desarrollo JavaScript/TypeScript, remoto, híbrido o presencial en Tucumán.",
     "email": "Enviame un Email",
-    "availability": "Ubicado en Tucuman, Argentina (UTC-3)",
+    "availability": "Tucumán, Argentina (UTC-3)",
     "open_to_work": "Abierto a oportunidades"
   },
   "footer": {
     "copyright": "Hecho con Next.js · {year}",
-    "made_with": "Disenado y Desarrollado por LeandroDBechara"
+    "made_with": "Diseñado y desarrollado por LeandroDBechara"
   },
   "notFound": {
-    "title": "Pagina no encontrada",
-    "description": "La pagina que buscabas no existe.",
+    "title": "Página no encontrada",
+    "description": "La página que buscabas no existe.",
     "backHome": "Ir al inicio"
   }
 }

@@ -1,49 +1,51 @@
 {
   "slug": "dgt-web",
-  "title": "DGT_Web",
-  "titleEs": "DGT_Web",
-  "year": 2022,
-  "status": "open-source",
+  "title": "DGT Web",
+  "titleEs": "DGT Web",
+  "year": 2024,
   "category": "web",
-  "thumbnail": "/projects/DGT-Web/Logo.svg",
+  "thumbnail": "/projects/DGT-Web/DGT-Web-Map.jpeg",
   "gallery": [
     "/projects/DGT-Web/DGT-Web-Infracciones.jpeg",
     "/projects/DGT-Web/DGT-Web-Leg.jpeg",
     "/projects/DGT-Web/DGT-Web-Map.jpeg"
-
   ],
-  "technologies": ["JavaScript","React", "CSS","Vitest"],
+  "technologies": [
+    "React",
+    "JavaScript",
+    "CSS",
+    "Vite"
+  ],
   "github": "https://github.com/LeandroDBechara/DGT_Web",
-  "summary": "Web project built for the General Directorate of Transport.",
-  "summaryEs": "Proyecto web construido para la Dirección General de Transporte.",
-  "problem": "The goal was to modernize the processes and services offered to the citizen by the General Directorate of Transport.",
-  "problemEs": "El objetivo fue la modernización de trámites y servicios ofrecidos al ciudadano por parte de la Dirección General de Transporte.",
-  "solution": "I delivered a clean web implementation with interactive sections and reusable UI patterns.",
-  "solutionEs": "Entregue una implementacion web limpia con secciones interactivas y patrones UI reutilizables.",
+  "summary": "Portal for Tucumán's transport authority that brings together bus routes, traffic fines, regulations and procedure requirements.",
+  "summaryEs": "Portal de la Dirección General de Transporte de Tucumán que reúne recorridos de colectivos, multas, normativa y requisitos de trámites.",
+  "problem": "Most of the information about bus routes, fines and procedures had to be requested in person.",
+  "problemEs": "La información sobre recorridos, multas y trámites se pedía sobre todo en persona.",
+  "solution": "I gathered it all in a single website, with a public demo that works without a server and uses fictional fine data.",
+  "solutionEs": "Reuní todo en un solo sitio, con una demo pública que funciona sin servidor y usa datos de multas ficticios.",
   "challenges": [
-    "Renovation of the image",
-    "Effective and precise communication with visitors",
-    "Data and content management",
-    "Responsive and accessible interface"
+    "Validating both Argentine license plate formats in the fine lookup",
+    "Keeping the demo working without a server, falling back to JSON files if the API does not respond",
+    "Presenting regulations and procedures clearly to visitors"
   ],
   "challengesEs": [
-    "Renovacion de imagen",
-    "Comunicacion efectiva y precisa con los visitantes",
-    "Gestion de datos y contenido",
-    "Interfaz responsive y accesible"
+    "Validar los dos formatos de patente argentinos en la consulta de multas",
+    "Mantener la demo operativa sin servidor, con archivos JSON si la API no responde",
+    "Presentar la normativa y los trámites con claridad para los visitantes"
   ],
   "features": [
-    "Responsive user interface",
-    "Interactive bus line search",
-    "Transport fine status inquiry",
-    "Secure portal for CRUD operations"
+    "Bus line search with each route on a map",
+    "Fine lookup by national ID or license plate",
+    "Regulations and resolutions readable on the site",
+    "Admin panel prototype for documents and bus lines"
   ],
   "featuresEs": [
-    "Interfaz responsive",
-    "Consulta interactiva de líneas de colectivo",
-    "Consulta de estados de multas de transporte",
-    "Portal seguro para operaciones CRUD de la organizacion"
+    "Búsqueda de líneas de colectivo con su recorrido en el mapa",
+    "Consulta de multas por DNI o patente",
+    "Normativa y resoluciones para leer en el mismo sitio",
+    "Prototipo de panel de administración para documentos y líneas"
   ],
-  "architecture": "Static web architecture with modular JavaScript and component-style CSS organization and unit tests with Vitest.",
-  "architectureEs": "Arquitectura web estatica con JavaScript modular y organizacion CSS tipo componentes y verificaciones unitarias con Vitest."
+  "architecture": "Multi-page React site built with Vite, with React Context providers for data, published on GitHub Pages.",
+  "architectureEs": "Sitio React de varias páginas compilado con Vite, con proveedores de React Context para los datos, publicado en GitHub Pages.",
+  "live": "https://leandrodbechara.github.io/DGT_Web/"
 }

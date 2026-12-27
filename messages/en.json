@@ -1,13 +1,15 @@
 {
   "hero": {
     "title": "Leandro David Bechara",
-    "tagline": "Information Systems Engineer · Mobile & Web Developer",
-    "description": "I build software solutions that make a difference. Passionate about clean code, system design, and digital products users love.",
+    "tagline": "Information Systems Engineer · Data Engineering & Analytics · Full Stack Development",
+    "description": "I build data pipelines, dashboards and the applications that feed them, with Databricks, PySpark, SQL and Power BI, and with TypeScript, NestJS, React and PostgreSQL. I have 5 years of IT experience and over 3 in development, across jobs and personal projects.",
     "cta_projects": "View Projects",
     "cta_contact": "Contact Me",
+    "availability_note": "Data engineering, data analysis or JavaScript/TypeScript roles. Remote, hybrid or on-site in Tucumán.",
     "cta_cv": "Download CV"
   },
   "nav": {
+    "experience": "Experience",
     "projects": "Projects",
     "skills": "Skills",
     "contact": "Contact",
@@ -18,7 +20,7 @@
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "Selected work across mobile, backend, web and game development.",
+    "subtitle": "Selected work across data, backend, mobile, web and game development.",
     "preview_title": "Featured Projects",
     "view_project": "View Project",
     "view_all": "View All Projects",
@@ -31,33 +33,45 @@
     "technical_stack": "Technical Stack",
     "key_features": "Key Features",
     "main_challenges": "Main Challenges",
-    "status": {
-      "production": "In Production",
-      "development": "In Development",
-      "open-source": "Open Source"
-    },
+    "parts_title": "The ecosystem",
+    "parts_subtitle": "Three pieces that share users, points and rewards through one API.",
+    "parts_count": "{count} parts",
+    "part_of": "Part of the {name} ecosystem",
     "category": {
+      "data": "Data",
       "web": "Web",
       "mobile": "Mobile",
       "game": "Game",
-      "backend": "Backend"
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "full-stack": "Full Stack"
     }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Where I've applied data, development and IT support.",
+    "education_title": "Education",
+    "education_degree": "Information Systems Engineering",
+    "education_institution": "National Technological University (UTN)",
+    "education_location": "Tucumán, Argentina"
   },
   "skills": {
     "title": "Skills",
-    "subtitle": "Technologies I use to ship reliable software.",
+    "subtitle": "Technologies I use to build pipelines, dashboards and applications.",
     "categories": {
-      "languages": "Languages & Markup",
-      "frameworks": "Frameworks & Libraries",
+      "data": "Data Engineering",
+      "analytics": "Data Analytics & GIS",
+      "languages": "Languages",
+      "frontend": "Frontend & Mobile",
       "backend": "Backend & Databases",
-      "tools": "Tools & Platforms"
+      "tools": "Tools"
     }
   },
   "contact": {
     "title": "Let's Connect",
-    "subtitle": "Open to opportunities. Feel free to reach out.",
+    "subtitle": "I am looking for a role in data engineering, data analysis or JavaScript/TypeScript development, remote, or hybrid or on-site in Tucumán.",
     "email": "Email Me",
-    "availability": "Based in Tucuman, Argentina (UTC-3)",
+    "availability": "Tucumán, Argentina (UTC-3)",
     "open_to_work": "Open to opportunities"
   },
   "footer": {

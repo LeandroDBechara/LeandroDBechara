@@ -1,0 +1,53 @@
+{
+  "slug": "monitor-bcra",
+  "title": "Argentine Financial System Monitor (BCRA)",
+  "titleEs": "Monitor del Sistema Financiero Argentino (BCRA)",
+  "year": 2026,
+  "category": "data",
+  "thumbnail": "/projects/MonitorBCRA/resumen.jpg",
+  "gallery": [
+    "/projects/MonitorBCRA/resumen.jpg",
+    "/projects/MonitorBCRA/tasas.jpg",
+    "/projects/MonitorBCRA/liquidez.jpg"
+  ],
+  "technologies": [
+    "Databricks",
+    "PySpark",
+    "SQL",
+    "Delta Lake",
+    "Power BI",
+    "Python",
+    "Unity Catalog"
+  ],
+  "github": "https://github.com/LeandroDBechara/monitor-financiero-BCRA",
+  "summary": "End-to-end data pipeline on Databricks that updates 10 monetary indicators and USD and EUR exchange rates every day, with a Power BI dashboard.",
+  "summaryEs": "Pipeline de datos de extremo a extremo en Databricks que actualiza todos los días 10 indicadores monetarios y las cotizaciones del dólar y el euro, con un tablero en Power BI.",
+  "problem": "The public APIs of Argentina's central bank (BCRA) return paginated JSON with a different structure per service, series with different frequencies and a catalog of more than 4,000 variables. Following a few indicators over time means downloading and cleaning all of that again and again.",
+  "problemEs": "Las APIs públicas del Banco Central (BCRA) devuelven JSON paginado con estructuras distintas por servicio, series con frecuencias diferentes y un catálogo de más de 4.000 variables. Seguir unos pocos indicadores en el tiempo obliga a descargar y limpiar todo eso una y otra vez.",
+  "solution": "I built a pipeline with a medallion architecture that keeps the original data, cleans it, checks its quality and publishes analysis-ready tables with data from 2020 onwards. It runs once a day in 2 to 3 minutes and feeds a 3-page dashboard.",
+  "solutionEs": "Construí un pipeline con arquitectura medallion que conserva los datos originales, los limpia, controla su calidad y publica tablas listas para analizar, con datos desde 2020. Se ejecuta una vez por día en 2 a 3 minutos y alimenta un tablero de 3 páginas.",
+  "challenges": [
+    "Recovering more than 1,000 variables that were being lost from the 4,037-variable catalog, by fixing the pagination stop condition",
+    "Loading only new data on each run, with a 7-day overlap to absorb corrections from the source",
+    "Keeping bad data out of the dashboard by validating staging tables before publishing"
+  ],
+  "challengesEs": [
+    "Recuperar más de 1.000 variables que se perdían del catálogo de 4.037, al corregir la condición de corte de la paginación",
+    "Cargar solo los datos nuevos en cada ejecución, con una ventana de 7 días para absorber correcciones de la fuente",
+    "Evitar que datos con errores lleguen al tablero, con validaciones sobre tablas de staging antes de publicar"
+  ],
+  "features": [
+    "Incremental ingestion with watermarks, pagination and retries",
+    "Checks for nulls, duplicates and uncatalogued series",
+    "4 chained tasks with a daily schedule, automatic retries and email alerts on failure",
+    "Power BI dashboard with period changes, a 30-day moving average and a rate spread"
+  ],
+  "featuresEs": [
+    "Ingesta incremental con marcas de agua, paginación y reintentos",
+    "Controles de nulos, duplicados y series sin catálogo",
+    "4 tareas encadenadas con programación diaria, reintentos automáticos y aviso por correo ante fallos",
+    "Tablero de Power BI con variaciones, media móvil de 30 días y spread de tasas"
+  ],
+  "architecture": "Medallion architecture (bronze, silver, gold) on Delta Lake and Unity Catalog, orchestrated with a Databricks job. Power BI reads the gold layer.",
+  "architectureEs": "Arquitectura medallion (bronze, silver, gold) sobre Delta Lake y Unity Catalog, orquestada con un job de Databricks. Power BI lee la capa gold."
+}

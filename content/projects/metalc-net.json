@@ -3,40 +3,43 @@
   "title": "MetalC.net",
   "titleEs": "MetalC.net",
   "year": 2026,
-  "status": "practice learning project",
-  "category": "full-stack",
+  "category": "backend",
   "thumbnail": "/projects/dot-net.png",
-  "gallery": [
-
+  "gallery": [],
+  "technologies": [
+    "C#",
+    ".NET",
+    "SQL Server"
   ],
-  "technologies": [".NET", "C#", "SQL Server"],
   "github": "https://github.com/LeandroDBechara/MetalC.net",
-  "summary": "Web platform built with .NET focused on robust business workflows and data management.",
-  "summaryEs": "Plataforma web construida en .NET enfocada en flujos de negocio robustos y gestion de datos.",
-  "problem": "The project required a stable enterprise-oriented web solution for operational processes.",
-  "problemEs": "El proyecto requeria una solucion web orientada a empresa para procesos operativos.",
-  "solution": "I implemented core modules in .NET with a structured backend and relational data design.",
-  "solutionEs": "Implemente modulos core en .NET con backend estructurado y diseno relacional de datos.",
+  "summary": "REST API to manage people and record their visits, built with .NET 10 to practice Clean Architecture. Visits are in progress.",
+  "summaryEs": "API REST para gestionar personas y registrar sus visitas, hecha con .NET 10 para practicar Clean Architecture. Las visitas están en desarrollo.",
+  "problem": "I wanted to learn how to keep business rules independent from the database and the web framework in .NET.",
+  "problemEs": "Quería aprender a mantener las reglas de negocio independientes de la base de datos y del framework web en .NET.",
+  "solution": "I implemented complete person management with 6 REST endpoints and Clean Architecture in 4 layers.",
+  "solutionEs": "Implementé la gestión completa de personas con 6 endpoints REST y Clean Architecture en 4 capas.",
   "challenges": [
-    "Aligning technical implementation with business rules",
-    "Designing maintainable backend modules in C#",
-    "Ensuring reliable SQL Server data flows"
+    "Keeping the domain free of external dependencies",
+    "Having entities validate and protect their own state",
+    "Separating generic operations from specific lookups with small interfaces"
   ],
   "challengesEs": [
-    "Alinear implementacion tecnica con reglas de negocio",
-    "Disenar modulos backend mantenibles en C#",
-    "Asegurar flujos de datos confiables en SQL Server"
+    "Mantener el dominio sin dependencias externas",
+    "Hacer que las entidades validen y protejan su propio estado",
+    "Separar las operaciones genéricas de las búsquedas específicas con interfaces pequeñas"
   ],
   "features": [
-    "Business-oriented management modules",
-    "Role-based web workflows",
-    "Structured persistence layer"
+    "Create, read, update and delete people",
+    "Lookup by ID or code",
+    "Automatic update timestamps",
+    "OpenAPI document"
   ],
   "featuresEs": [
-    "Modulos de gestion orientados al negocio",
-    "Flujos web por roles",
-    "Capa de persistencia estructurada"
+    "Alta, consulta, edición y baja de personas",
+    "Búsqueda por ID o por código",
+    "Fecha de actualización automática",
+    "Documento OpenAPI"
   ],
-  "architecture": "Layered .NET architecture with SQL Server persistence and domain-driven module separation.",
-  "architectureEs": "Arquitectura en capas con .NET, persistencia SQL Server y separacion de modulos por dominio."
+  "architecture": "Four layers (Domain, Application, Data and WebApi) with ASP.NET Core Minimal APIs, Entity Framework Core and SQL Server.",
+  "architectureEs": "Cuatro capas (Domain, Application, Data y WebApi) con ASP.NET Core Minimal APIs, Entity Framework Core y SQL Server."
 }
