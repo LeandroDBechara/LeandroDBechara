@@ -1,0 +1,71 @@
+[
+  {
+    "id": "virtual-remote-partner",
+    "role": "IT Support Specialist",
+    "roleEs": "Especialista en Soporte IT",
+    "company": "Virtual Remote Partner",
+    "location": "Tucumán, Argentina",
+    "workType": "Freelance",
+    "workTypeEs": "Freelance",
+    "start": "2021-06",
+    "end": "2026-06",
+    "highlights": [
+      "Provided technical support to client companies for 5 years, diagnosing and repairing hardware and software failures.",
+      "Created and synchronized company profiles so that each user could work with their systems configured.",
+      "Resolved IT security incidents on devices to protect client data.",
+      "Restored systems and installed the applications each workstation needed to operate."
+    ],
+    "highlightsEs": [
+      "Di soporte técnico durante 5 años a empresas clientes, con diagnóstico y reparación de fallos de hardware y software.",
+      "Creé y sincronicé perfiles de empresa para que cada usuario trabajara con sus sistemas configurados.",
+      "Resolví incidentes de seguridad informática en dispositivos para proteger los datos de los clientes.",
+      "Restauré sistemas e instalé las aplicaciones que cada puesto necesitaba para operar."
+    ]
+  },
+  {
+    "id": "dgt-tucuman",
+    "role": "Data Analyst & IT Support",
+    "roleEs": "Analista de Datos y Soporte IT",
+    "company": "Dirección General de Transporte de Tucumán",
+    "location": "Tucumán, Argentina",
+    "workType": "Part-time",
+    "workTypeEs": "Jornada parcial",
+    "start": "2023-03",
+    "end": "2024-08",
+    "featured": true,
+    "highlights": [
+      "Cut about 20 hours of manual work per week and reduced errors in traffic fine documentation with Python automation scripts.",
+      "Reduced case file management time by about 15% through improvements to the record-keeping system and staff training on its use.",
+      "Identified geographic patterns in traffic violations to support decision-making, through statistical and geospatial analysis.",
+      "Improved the performance and functionality of the institutional website, with changes to the frontend and to how information is presented.",
+      "Managed the issuance of the no-debt certificate for the sugarcane harvest permit and assisted users throughout the process.",
+      "Kept the agency's equipment and applications running, with technical support and configuration of communication between devices."
+    ],
+    "highlightsEs": [
+      "Reduje unas 20 horas semanales de trabajo manual y disminuí los errores en la documentación de multas de tránsito, con scripts de automatización en Python.",
+      "Reduje cerca de un 15 % el tiempo de gestión de expedientes, con mejoras en el sistema de registro y capacitación al personal sobre su uso.",
+      "Identifiqué patrones geográficos en las infracciones de tránsito para apoyar la toma de decisiones, mediante análisis estadístico y geoespacial.",
+      "Mejoré el rendimiento y la funcionalidad de la página web institucional, con cambios en el frontend y en la presentación de la información.",
+      "Gestioné el otorgamiento del certificado de libre deuda para el permiso de zafra y atendí a los usuarios durante el trámite.",
+      "Mantuve operativos los equipos y las aplicaciones del organismo, con soporte técnico y configuración de la comunicación entre dispositivos."
+    ]
+  },
+  {
+    "id": "pc-repair",
+    "role": "PC Repair Technician",
+    "roleEs": "Técnico en Reparación de PC",
+    "company": "Self-employed professional",
+    "companyEs": "Profesional independiente",
+    "location": "San Miguel de Tucumán, Argentina",
+    "start": "2021-05",
+    "end": "2022-05",
+    "highlights": [
+      "Performed physical maintenance, restoration and configuration of computers.",
+      "Installed operating systems and application packages."
+    ],
+    "highlightsEs": [
+      "Realicé mantenimiento físico, restauración y configuración de equipos.",
+      "Instalé sistemas operativos y paquetes de aplicaciones."
+    ]
+  }
+]
